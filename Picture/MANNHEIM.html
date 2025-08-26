@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)http://127.0.0.1:5500/Practice/6A/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANNHEIM</title>
+    
+    
+<link rel="stylesheet" href="./MANNHEIM_files/index.css"><link rel="icon" href="http://127.0.0.1:5500/Practice/6A/Picture/1.jpeg"></head>
+<body>
+    <div class="container">
+        <div class="info">
+            <div class="main-info">
+                <h1>Create account</h1>
+
+
+                <form action="http://127.0.0.1:5500/Practice/6A/account.html" target="_blank" autocomplete="on">
+                    <button class="su" onclick="document.location=&#39;https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fwww.google.com%3Fhl%3Den-US&amp;ec=GAlA8wE&amp;hl=en&amp;flowName=GlifWebSignIn&amp;flowEntry=AddSession&amp;dsh=S522388669%3A1754608119911251&#39;"><img src="./MANNHEIM_files/google.png" alt="google logo" class="google"><p class="sug">Sign up with Google</p></button>
+                
+                    <br><br>
+                    <hr>
+                    <p class="or">OR</p>
+                    <label for="fname">First Name*</label>
+                    <br>
+                    <input type="text" id="fname" name="fname" placeholder="Enter your first name" required="">
+                    <br><br>
+                    <label for="email">Email*</label>
+                    <br>
+                    <input type="text" id="email" name="email" placeholder="Enter your email" required="">
+                    <br><br>
+                    <label for="password">Password*</label>
+                    <br>
+                    <input type="text" id="password" name="password" placeholder="Create a password" required="">
+                    <p class="note">Must be at least 8 characters</p>
+                    <input type="submit" value="Create Account" class="ca">
+                </form>
+        
+                <p>Already have an account? <a href="https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fwww.google.com%3Fhl%3Den-US&amp;ec=GAlA8wE&amp;hl=en&amp;flowName=GlifWebSignIn&amp;flowEntry=AddSession&amp;dsh=S522388669%3A1754608119911251">Log in</a></p>
+       
+            </div>
+        </div>
+        
+            <br>
+        
+        <div class="image">
+            <div class="image-text">
+                <br>
+                <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+                <p class="ideas">Start turning your ideas into reality</p>
+                <p class="free">Create a free account and get full access to all features for 30 days. <br>
+                No credit card needed. Trusted by over 4,000 professionals.</p>
+                              <img src="./MANNHEIM_files/fivestars2.jpeg" alt="fivestars" width="80px" height="40px" class="fivestars"><p><sup>5.0</sup></p>
+                <br>
+                <br><br>
+                <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+                
+            </div>
+        </div>
+    </div>
+    
+    
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>

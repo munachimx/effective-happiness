@@ -1,0 +1,101 @@
+body {
+    background-color: rgba(0, 0, 0, 0.663);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container {
+    border-color: black;
+    border-style: hidden;
+    background-color: rgba(255, 255, 255, 0.588);
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 200px;
+    margin-bottom: 200px;
+    display: inline-flex;
+    align-content: center;
+}
+
+.info {
+    border-color: rgb(0, 0, 0);
+    border-style: hidden;
+    height: 800px;
+}
+
+.main-info {
+    padding: 50px;
+}
+
+.image {
+    border-color: black;
+    border-style: hidden;
+    background-image: url('/Practice/6A/Picture/woman.jpg');
+    background-repeat: no-repeat;
+    background-attachment: inherit;
+    background-size: 100% 100%;
+    height: 800px;
+    width: 700px;
+}
+
+.ca {
+    background-color: rgb(8, 8, 56);
+    color: white;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    width: 325px;
+}
+
+.su {
+    padding: 10px;
+    width: 300px;
+    background-color: white;
+}
+.sug {
+    text-align: center;
+    font-weight: bold;
+}
+.google {
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+}
+
+input {
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 300px;
+    align-content: center;
+}
+
+.or {
+    color: grey;
+    text-align: center;
+}
+
+.note {
+    color: grey;
+}
+
+a {
+    color: rgb(8, 8, 56);
+}
+
+.ideas {
+    font-size: 50px;
+    color: white;
+}
+.free {
+    color: white;
+}
+
+.za {
+    text-align: left;
+    font-weight: bold;
+}
+
+.image-text {
+    padding: 40px;
+}
+
